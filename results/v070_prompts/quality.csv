@@ -1,0 +1,7 @@
+model,dataset,run,metric,mean,n,paper_llama2,empty_outputs,copy_rate_3gram
+llama2,coqa,coqa_n300,Rouge_rougeL,0.7130636459572992,300,0.51,0,
+llama2,coqa,coqa_n300,Bert,0.9515360182523728,300,0.91,0,
+llama2,wmt14_deen,wmt14_deen_n300,Rouge_rougeL,0.5880558614759519,300,0.54,0,
+llama2,wmt14_deen,wmt14_deen_n300,Bert,0.94871586561203,300,0.93,0,
+llama2,xsum,xsum_n300,Rouge_rougeL,0.14609713907841998,300,0.19,7,0.8842262996785709
+llama2,xsum,xsum_n300,Bert,0.8423435699939728,300,0.86,7,0.8842262996785709

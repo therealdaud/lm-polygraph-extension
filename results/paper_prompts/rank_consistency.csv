@@ -1,0 +1,13 @@
+dataset,metric,spearman,p,n_methods,best_llama2,best_llama31
+aeslc,Bert,0.6470588235294119,0.004991395929870346,17,MaximumSequenceProbability,EigValLaplacian_NLI_score_entail
+aeslc,Rouge_rougeL,0.6446078431372549,0.005214479339958623,17,SemanticEntropy,EigValLaplacian_NLI_score_entail
+babiqa,Bert,0.8277132150485051,4.110257918470418e-05,17,MaximumSequenceProbability,MaximumSequenceProbability
+babiqa,Rouge_rougeL,0.8424281166493675,2.2014107206814e-05,17,MaximumSequenceProbability,MaximumSequenceProbability
+coqa,Bert,0.8970588235294119,1.0662246540443243e-06,17,MaximumSequenceProbability,MaximumSequenceProbability
+coqa,Rouge_rougeL,0.928921568627451,7.287799106752726e-08,17,MaximumSequenceProbability,MaximumSequenceProbability
+wmt14_deen,Bert,0.44117647058823534,0.07627668292313645,17,Perplexity,DegMat_Jaccard_score
+wmt14_deen,Rouge_rougeL,0.7990196078431374,0.0001193970638438656,17,Perplexity,Eccentricity_Jaccard_score
+wmt14_fren,Bert,0.8627450980392157,8.317125318327611e-06,17,DegMat_Jaccard_score,DegMat_Jaccard_score
+wmt14_fren,Rouge_rougeL,0.9411764705882353,1.827557490630062e-08,17,Perplexity,Perplexity
+xsum,Bert,0.2720588235294118,0.2907959385044183,17,LexicalSimilarity_rouge1,EigValLaplacian_Jaccard_score
+xsum,Rouge_rougeL,-0.3602941176470589,0.15542704025456905,17,NumSemSets,EigValLaplacian_Jaccard_score
